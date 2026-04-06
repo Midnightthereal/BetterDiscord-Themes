@@ -1,4 +1,4 @@
-/* Sukuna core.css — teljes CSS alap a theme-hez */
+/* Sukuna core.css — teljes CSS alap a BetterDiscord theme-hez */
 
 /* Fő háttér */
 .theme-dark {
@@ -6,32 +6,69 @@
   background-image: url('https://wallpapers.com/images/featured/sukuna-4k-do5f4d61t6h4j945.webp') !important;
   background-size: cover !important;
   background-position: center !important;
+  color: #ffffff !important;
 }
 
 /* Színek */
 :root {
-  --background-primary: #000000;
-  --text-normal: #ffffff;
-  --accent: #ed2626;
-  --highlight: #FF6F0F;
+  --background-primary: #000000;      /* fekete */
+  --text-normal: #ffffff;             /* fehér */
+  --accent-red: #ed2626;              /* piros */
+  --accent-pink: #e643e6;             /* rózsaszín */
+  --highlight: #FF6F0F;               /* narancs kiemelés */
 }
 
 /* Sidebar */
 .sidebar-1tnWFu {
-  background-color: #1d1dde !important;
-  border-right: 2px solid var(--accent) !important;
+  background-color: #1d1dde !important; /* kékes fekete */
+  border-right: 2px solid var(--accent-red) !important;
 }
 
 /* Chat buborék */
 .messageContent-2qWWxC {
-  background-color: rgba(0,0,0,0.8) !important;
-  border: 1px solid var(--accent) !important;
+  background-color: rgba(0,0,0,0.8) !important; /* félig átlátszó fekete */
+  border: 1px solid var(--accent-red) !important;
   border-radius: 8px !important;
   color: var(--text-normal) !important;
 }
 
 /* Mentions */
 .mentioned-3FC1dS {
-  background-color: var(--accent) !important;
+  background-color: var(--accent-pink) !important;
   color: #ffffff !important;
+  font-weight: bold !important;
 }
+
+/* Input box */
+.textArea-12jD-V {
+  background-color: rgba(0,0,0,0.7) !important;
+  color: var(--text-normal) !important;
+  border: 1px solid var(--accent-red) !important;
+  border-radius: 4px !important;
+}
+
+/* Button */
+.button-38aScr, .button-1bFSu4 {
+  background-color: rgba(30,0,0,0.9) !important; /* sötét piros-fekete */
+  color: var(--text-normal) !important;
+  border: 1px solid var(--accent-pink) !important;
+  border-radius: 4px !important;
+}
+.button-38aScr:hover, .button-1bFSu4:hover {
+  background-color: var(--accent-pink) !important;
+}
+
+/* Scrollbar */
+.scrollbar-3dvm_9 {
+  background-color: #111111 !important;
+  width: 8px !important;
+}
+.scrollbar-3dvm_9:hover {
+  background-color: var(--accent-red) !important;
+}
+
+/* Online status */
+.status-online { background-color: #36e036 !important; }
+.status-offline { background-color: #4d4d4d !important; }
+.status-idle { background-color: #fafa28 !important; }
+.status-dnd { background-color: var(--accent-red) !important; }
