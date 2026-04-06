@@ -1,0 +1,37 @@
+/* Sukuna core.css — teljes CSS alap a theme-hez */
+
+/* Fő háttér */
+.theme-dark {
+  background-color: #000000 !important;
+  background-image: url('https://wallpapers.com/images/featured/sukuna-4k-do5f4d61t6h4j945.webp') !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+/* Színek */
+:root {
+  --background-primary: #000000;
+  --text-normal: #ffffff;
+  --accent: #ed2626;
+  --highlight: #FF6F0F;
+}
+
+/* Sidebar */
+.sidebar-1tnWFu {
+  background-color: #1d1dde !important;
+  border-right: 2px solid var(--accent) !important;
+}
+
+/* Chat buborék */
+.messageContent-2qWWxC {
+  background-color: rgba(0,0,0,0.8) !important;
+  border: 1px solid var(--accent) !important;
+  border-radius: 8px !important;
+  color: var(--text-normal) !important;
+}
+
+/* Mentions */
+.mentioned-3FC1dS {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+}
